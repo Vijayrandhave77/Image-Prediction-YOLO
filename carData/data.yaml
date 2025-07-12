@@ -1,0 +1,13 @@
+train: d:\Programming\WEB DEVELOPMENT\AIML\yolo_model\carData\train\images
+val: d:\Programming\WEB DEVELOPMENT\AIML\yolo_model\carData\valid\images
+test: d:\Programming\WEB DEVELOPMENT\AIML\yolo_model\carData\test\images
+
+nc: 1
+names: ['car']
+
+roboflow:
+  workspace: adham-inlnc
+  project: car-osqgh
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/adham-inlnc/car-osqgh/dataset/2
